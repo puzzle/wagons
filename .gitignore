@@ -15,3 +15,5 @@ test/ci/*.gemfile.lock
 .ruby-version
 .byebug_history
 .idea
+/vendor/
+*.iml
